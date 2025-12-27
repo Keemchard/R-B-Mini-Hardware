@@ -9,6 +9,16 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="RBMiniHardware.accdb" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="RBMiniHardware.accdb">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="System.Data.OleDb" Version="10.0.1" />
   </ItemGroup>
 

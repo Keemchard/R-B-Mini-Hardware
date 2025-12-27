@@ -210,8 +210,9 @@ namespace RBMiniHardwareSalesSystem
                 }
             }
 
-            using (OleDbConnection conn = new OleDbConnection(
-                @"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\RBMiniHardware.accdb"))
+            //using (OleDbConnection conn = new OleDbConnection(
+            //    @"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\RBMiniHardware.accdb"))
+            using (OleDbConnection conn = Database.GetConnection())
             {
                 conn.Open();
                 OleDbTransaction transaction = conn.BeginTransaction();

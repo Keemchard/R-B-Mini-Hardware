@@ -3,16 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\rbminihardwaresalessystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:rbminihardwaresalessystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\frmsalesmonitoring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmsalesmonitoring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\frmpurchaseorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmpurchaseorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\frmpurchaseorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmpurchaseorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\frmpurchaseorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmpurchaseorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\rbminihardwaresalessystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:rbminihardwaresalessystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\frmsalesmonitoring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmsalesmonitoring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\frmsalesmonitoring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,12 +47,12 @@
       "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\frmitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\frmitems.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmitems.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\frmitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\frmitems.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
@@ -41,14 +61,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|c:\\users\\keemchard tamio\\desktop\\rbminihardwareproj\\rbminihardwaresalessystem\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1371A107-8E87-1DA0-9682-08E26AE517AD}|RBMiniHardwareSalesSystem.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,48 +70,111 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "RBMiniHardwareSalesSystem",
-              "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\RBMiniHardwareSalesSystem.csproj",
-              "RelativeDocumentMoniker": "RBMiniHardwareSalesSystem.csproj",
-              "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\RBMiniHardwareSalesSystem.csproj",
-              "RelativeToolTip": "RBMiniHardwareSalesSystem.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-12-27T04:55:34.334Z",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:34:31.142Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "FrmPurchaseOrder.Designer.cs",
               "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmPurchaseOrder.Designer.cs",
               "RelativeDocumentMoniker": "FrmPurchaseOrder.Designer.cs",
               "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmPurchaseOrder.Designer.cs",
               "RelativeToolTip": "FrmPurchaseOrder.Designer.cs",
-              "ViewState": "AgIAAFcBAAAAAAAAAAAAwHoBAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T11:57:22.028Z"
+              "WhenOpened": "2025-12-26T11:57:22.028Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "FrmPurchaseOrder.cs",
+              "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmPurchaseOrder.cs",
+              "RelativeDocumentMoniker": "FrmPurchaseOrder.cs",
+              "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmPurchaseOrder.cs",
+              "RelativeToolTip": "FrmPurchaseOrder.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAQwNoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:34:05.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\Database.cs",
+              "RelativeDocumentMoniker": "Database.cs",
+              "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\Database.cs",
+              "RelativeToolTip": "Database.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T09:34:15.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmPurchaseOrder.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmPurchaseOrder.cs",
+              "RelativeDocumentMoniker": "FrmPurchaseOrder.cs",
+              "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmPurchaseOrder.cs [Design]",
+              "RelativeToolTip": "FrmPurchaseOrder.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:34:03.128Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RBMiniHardwareSalesSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\RBMiniHardwareSalesSystem.csproj",
+              "RelativeDocumentMoniker": "RBMiniHardwareSalesSystem.csproj",
+              "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\RBMiniHardwareSalesSystem.csproj",
+              "RelativeToolTip": "RBMiniHardwareSalesSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-27T04:55:34.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmLogin.cs",
+              "RelativeToolTip": "FrmLogin.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAEwLYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T06:51:36.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "FrmSalesMonitoring.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmSalesMonitoring.cs",
               "RelativeDocumentMoniker": "FrmSalesMonitoring.cs",
               "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmSalesMonitoring.cs [Design]",
               "RelativeToolTip": "FrmSalesMonitoring.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T11:32:40.723Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-12-26T11:32:40.723Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "FrmSalesMonitoring.cs",
               "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmSalesMonitoring.cs",
               "RelativeDocumentMoniker": "FrmSalesMonitoring.cs",
@@ -107,12 +182,11 @@
               "RelativeToolTip": "FrmSalesMonitoring.cs",
               "ViewState": "AgIAAF4AAAAAAAAAAAAtwG4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T11:15:39.49Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T11:15:39.49Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "FrmSalesMonitoring.Designer.cs",
               "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmSalesMonitoring.Designer.cs",
               "RelativeDocumentMoniker": "FrmSalesMonitoring.Designer.cs",
@@ -120,12 +194,11 @@
               "RelativeToolTip": "FrmSalesMonitoring.Designer.cs",
               "ViewState": "AgIAAJUAAAAAAAAAAAAjwK0AAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T11:15:23.628Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T11:15:23.628Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
               "Title": "FrmItems.cs",
               "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmItems.cs",
               "RelativeDocumentMoniker": "FrmItems.cs",
@@ -138,7 +211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "FrmItems.Designer.cs",
               "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmItems.Designer.cs",
               "RelativeDocumentMoniker": "FrmItems.Designer.cs",
@@ -146,69 +219,40 @@
               "RelativeToolTip": "FrmItems.Designer.cs",
               "ViewState": "AgIAAPoAAAAAAAAAAAAAAPwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T11:10:59.683Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T11:10:59.683Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "FrmItems.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmItems.cs",
               "RelativeDocumentMoniker": "FrmItems.cs",
               "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmItems.cs [Design]",
               "RelativeToolTip": "FrmItems.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T11:10:57.011Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-12-26T11:10:57.011Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "FrmItems.resx",
               "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmItems.resx",
               "RelativeDocumentMoniker": "FrmItems.resx",
               "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmItems.resx",
               "RelativeToolTip": "FrmItems.resx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
-              "WhenOpened": "2025-12-26T11:11:00.892Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-26T11:11:00.892Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Database.cs",
-              "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\Database.cs",
-              "RelativeDocumentMoniker": "Database.cs",
-              "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\Database.cs",
-              "RelativeToolTip": "Database.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T09:34:15.75Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "FrmLogin.cs",
-              "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmLogin.cs",
-              "RelativeDocumentMoniker": "FrmLogin.cs",
-              "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmLogin.cs",
-              "RelativeToolTip": "FrmLogin.cs",
-              "ViewState": "AgIAAKMAAAAAAAAAAAAwwKkAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:51:36.93Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "FrmLogin.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmLogin.cs",
               "RelativeDocumentMoniker": "FrmLogin.cs",
               "ToolTip": "C:\\Users\\Keemchard Tamio\\Desktop\\RBMiniHardwareProj\\RBMiniHardwareSalesSystem\\FrmLogin.cs [Design]",
               "RelativeToolTip": "FrmLogin.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-26T06:51:02.296Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-12-26T06:51:02.296Z"
             }
           ]
         }

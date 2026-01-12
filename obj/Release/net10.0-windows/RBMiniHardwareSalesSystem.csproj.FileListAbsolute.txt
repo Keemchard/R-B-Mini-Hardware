@@ -11,7 +11,6 @@ C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\ob
 C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.FrmItems.resources
 C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.FrmLogin.resources
 C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.FrmPurchaseOrder.resources
-C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.FrmSalesMonitoring.resources
 C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.FrmSignup.resources
 C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.Properties.Resources.resources
 C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.csproj.GenerateResource.cache
@@ -26,3 +25,10 @@ C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\ob
 C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.pdb
 C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.genruntimeconfig.cache
 C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\ref\RBMiniHardwareSalesSystem.dll
+C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\bin\Release\net10.0-windows\cs\RBMiniHardwareSalesSystem.resources.dll
+C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.FrmEditItem.resources
+C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.FrmHomeDashboard.resources
+C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.FrmTransaction.resources
+C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.UCItemsDashboard.resources
+C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\RBMiniHardwareSalesSystem.FrmFastSlowMoving.cs.resources
+C:\Users\Keemchard Tamio\Desktop\RBMiniHardwareProj\RBMiniHardwareSalesSystem\obj\Release\net10.0-windows\cs\RBMiniHardwareSalesSystem.resources.dll

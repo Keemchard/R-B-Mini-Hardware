@@ -1,196 +1,131 @@
-﻿//namespace RBMiniHardwareSalesSystem
-//{
-//    partial class FrmSalesMonitoring
-//    {
-//        /// <summary>
-//        /// Required designer variable.
-//        /// </summary>
-//        private System.ComponentModel.IContainer components = null;
-
-//        /// <summary>
-//        /// Clean up any resources being used.
-//        /// </summary>
-//        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
-//        protected override void Dispose(bool disposing)
-//        {
-//            if (disposing && (components != null))
-//            {
-//                components.Dispose();
-//            }
-//            base.Dispose(disposing);
-//        }
-
-//        #region Windows Form Designer generated code
-
-//        /// <summary>
-//        /// Required method for Designer support - do not modify
-//        /// the contents of this method with the code editor.
-//        /// </summary>
-//        private void InitializeComponent()
-//        {
-//            dataGridView1 = new DataGridView();
-//            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
-//            SuspendLayout();
-//            // 
-//            // dataGridView1
-//            // 
-//            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-//            dataGridView1.Location = new Point(205, 197);
-//            dataGridView1.Name = "dataGridView1";
-//            dataGridView1.Size = new Size(240, 150);
-//            dataGridView1.TabIndex = 0;
-//            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
-//            // 
-//            // FrmSalesMonitoring
-//            // 
-//            AutoScaleDimensions = new SizeF(7F, 15F);
-//            AutoScaleMode = AutoScaleMode.Font;
-//            ClientSize = new Size(800, 450);
-//            Controls.Add(dataGridView1);
-//            Name = "FrmSalesMonitoring";
-//            Text = "FrmSalesMonitoring";
-//            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
-//            ResumeLayout(false);
-//        }
-
-//        #endregion
-
-//        private DataGridView dataGridView1;
-//    }
-//}
+﻿
 
 namespace RBMiniHardwareSalesSystem
 {
-    partial class FrmSalesMonitoring
+    partial class FrmTransaction
     {
         private System.ComponentModel.IContainer components = null;
 
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
-            {
                 components.Dispose();
-            }
             base.Dispose(disposing);
         }
 
         private void InitializeComponent()
         {
             lblTitle = new Label();
-            lblDailySales = new Label();
-            lblWeeklySales = new Label();
-            lblMonthlySales = new Label();
-            dgvSales = new DataGridView();
-            btnRefresh = new Button();
-            btnClose = new Button();
-            ((System.ComponentModel.ISupportInitialize)dgvSales).BeginInit();
+            dgvTransactions = new DataGridView();
+            txtSearch = new TextBox();
+            cbYear = new ComboBox();
+            cbMonth = new ComboBox();
+            lblSearch = new Label();
+            lblMonth = new Label();
+            lblYear = new Label();
+            ((System.ComponentModel.ISupportInitialize)dgvTransactions).BeginInit();
             SuspendLayout();
             // 
             // lblTitle
             // 
             lblTitle.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
-            lblTitle.Location = new Point(20, 10);
+            lblTitle.Location = new Point(20, 12);
             lblTitle.Name = "lblTitle";
-            lblTitle.Size = new Size(400, 40);
+            lblTitle.Size = new Size(600, 35);
             lblTitle.TabIndex = 0;
-            lblTitle.Text = "Sales Monitoring";
+            lblTitle.Text = "TRANSACTIONS";
             // 
-            // lblDailySales
+            // dgvTransactions
             // 
-            lblDailySales.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            lblDailySales.ForeColor = Color.FromArgb(231, 76, 60);
-            lblDailySales.Location = new Point(20, 84);
-            lblDailySales.Name = "lblDailySales";
-            lblDailySales.Size = new Size(400, 30);
-            lblDailySales.TabIndex = 1;
-            lblDailySales.Text = "Daily Sales: ₱ 0.00";
+            dgvTransactions.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvTransactions.Location = new Point(20, 127);
+            dgvTransactions.Name = "dgvTransactions";
+            dgvTransactions.ReadOnly = true;
+            dgvTransactions.Size = new Size(1056, 498);
+            dgvTransactions.TabIndex = 2;
             // 
-            // lblWeeklySales
+            // txtSearch
             // 
-            lblWeeklySales.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            lblWeeklySales.ForeColor = Color.FromArgb(39, 174, 96);
-            lblWeeklySales.Location = new Point(20, 114);
-            lblWeeklySales.Name = "lblWeeklySales";
-            lblWeeklySales.Size = new Size(400, 30);
-            lblWeeklySales.TabIndex = 2;
-            lblWeeklySales.Text = "Weekly Sales: ₱ 0.00";
+            txtSearch.Location = new Point(100, 84);
+            txtSearch.Name = "txtSearch";
+            txtSearch.PlaceholderText = "Item name...";
+            txtSearch.Size = new Size(200, 23);
+            txtSearch.TabIndex = 1;
+            txtSearch.TextChanged += txtSearch_TextChanged;
             // 
-            // lblMonthlySales
+            // cbYear
             // 
-            lblMonthlySales.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            lblMonthlySales.ForeColor = Color.FromArgb(41, 128, 185);
-            lblMonthlySales.Location = new Point(20, 144);
-            lblMonthlySales.Name = "lblMonthlySales";
-            lblMonthlySales.Size = new Size(400, 30);
-            lblMonthlySales.TabIndex = 3;
-            lblMonthlySales.Text = "Monthly Sales: ₱ 0.00";
-            lblMonthlySales.Click += lblMonthlySales_Click;
+            cbYear.DropDownStyle = ComboBoxStyle.DropDownList;
+            cbYear.Location = new Point(370, 84);
+            cbYear.Name = "cbYear";
+            cbYear.Size = new Size(100, 23);
+            cbYear.TabIndex = 3;
+            cbYear.SelectedIndexChanged += cbYear_SelectedIndexChanged;
             // 
-            // dgvSales
+            // cbMonth
             // 
-            dgvSales.AllowUserToAddRows = false;
-            dgvSales.AllowUserToDeleteRows = false;
-            dgvSales.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dgvSales.Location = new Point(20, 183);
-            dgvSales.MultiSelect = false;
-            dgvSales.Name = "dgvSales";
-            dgvSales.ReadOnly = true;
-            dgvSales.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvSales.Size = new Size(540, 220);
-            dgvSales.TabIndex = 4;
+            cbMonth.DropDownStyle = ComboBoxStyle.DropDownList;
+            cbMonth.Location = new Point(530, 84);
+            cbMonth.Name = "cbMonth";
+            cbMonth.Size = new Size(120, 23);
+            cbMonth.TabIndex = 5;
+            cbMonth.SelectedIndexChanged += cbMonth_SelectedIndexChanged;
             // 
-            // btnRefresh
+            // lblSearch
             // 
-            btnRefresh.BackColor = Color.FromArgb(230, 126, 34);
-            btnRefresh.FlatStyle = FlatStyle.Flat;
-            btnRefresh.ForeColor = Color.White;
-            btnRefresh.Location = new Point(20, 423);
-            btnRefresh.Name = "btnRefresh";
-            btnRefresh.Size = new Size(100, 30);
-            btnRefresh.TabIndex = 5;
-            btnRefresh.Text = "Refresh";
-            btnRefresh.UseVisualStyleBackColor = false;
-            btnRefresh.Click += btnRefresh_Click;
+            lblSearch.Location = new Point(20, 84);
+            lblSearch.Name = "lblSearch";
+            lblSearch.Size = new Size(80, 23);
+            lblSearch.TabIndex = 1;
+            lblSearch.Text = "Search Item:";
             // 
-            // btnClose
+            // lblMonth
             // 
-            btnClose.BackColor = Color.FromArgb(192, 57, 43);
-            btnClose.FlatStyle = FlatStyle.Flat;
-            btnClose.ForeColor = Color.White;
-            btnClose.Location = new Point(130, 423);
-            btnClose.Name = "btnClose";
-            btnClose.Size = new Size(100, 30);
-            btnClose.TabIndex = 6;
-            btnClose.Text = "Close";
-            btnClose.UseVisualStyleBackColor = false;
-            btnClose.Click += btnClose_Click;
+            lblMonth.Location = new Point(480, 84);
+            lblMonth.Name = "lblMonth";
+            lblMonth.Size = new Size(50, 23);
+            lblMonth.TabIndex = 4;
+            lblMonth.Text = "Month:";
             // 
-            // FrmSalesMonitoring
+            // lblYear
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(590, 479);
+            lblYear.Location = new Point(320, 84);
+            lblYear.Name = "lblYear";
+            lblYear.Size = new Size(50, 23);
+            lblYear.TabIndex = 2;
+            lblYear.Text = "Year:";
+
+            // Inside InitializeComponent()
+            btnPrintReport = new Button();
+            btnPrintReport.Location = new Point(670, 84);
+            btnPrintReport.Size = new Size(120, 23);
+            btnPrintReport.Text = "Print Report";
+            btnPrintReport.Click += btnPrintReport_Click;
+            // 
+            // FrmTransaction
+            // 
+            ClientSize = new Size(1100, 637);
             Controls.Add(lblTitle);
-            Controls.Add(lblDailySales);
-            Controls.Add(lblWeeklySales);
-            Controls.Add(lblMonthlySales);
-            Controls.Add(dgvSales);
-            Controls.Add(btnRefresh);
-            Controls.Add(btnClose);
-            Name = "FrmSalesMonitoring";
-            Text = "Sales Monitoring";
-            Load += FrmSalesMonitoring_Load;
-            ((System.ComponentModel.ISupportInitialize)dgvSales).EndInit();
+            Controls.Add(lblSearch);
+            Controls.Add(txtSearch);
+            Controls.Add(lblYear);
+            Controls.Add(cbYear);
+            Controls.Add(lblMonth);
+            Controls.Add(cbMonth);
+            Controls.Add(dgvTransactions);
+            Controls.Add(btnPrintReport);
+            Name = "FrmTransaction";
+            Text = "Transaction";
+            Load += FrmTransaction_Load;
+            ((System.ComponentModel.ISupportInitialize)dgvTransactions).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
-        private Label lblTitle;
-        private Label lblWeeklySales;
-        private Label lblMonthlySales;
-        private DataGridView dgvSales;
-        private Button btnRefresh;
-        private Button btnClose;
-        private Label lblDailySales;
-
+        private Label lblTitle, lblSearch, lblMonth, lblYear;
+        private DataGridView dgvTransactions;
+        private TextBox txtSearch;
+        private ComboBox cbYear, cbMonth;
+        private Button btnPrintReport;
     }
 }

@@ -12,6 +12,11 @@
         },
         "runtime": {
           "RBMiniHardwareSalesSystem.dll": {}
+        },
+        "resources": {
+          "cs/RBMiniHardwareSalesSystem.resources.dll": {
+            "locale": "cs"
+          }
         }
       },
       "System.Data.OleDb/10.0.1": {

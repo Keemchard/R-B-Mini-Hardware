@@ -1,242 +1,4 @@
-﻿////namespace RBMiniHardwareSalesSystem
-////{
-////    partial class FrmAddItem
-////    {
-////        /// <summary>
-////        /// Required designer variable.
-////        /// </summary>
-////        private System.ComponentModel.IContainer components = null;
-
-////        /// <summary>
-////        /// Clean up any resources being used.
-////        /// </summary>
-////        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
-////        protected override void Dispose(bool disposing)
-////        {
-////            if (disposing && (components != null))
-////            {
-////                components.Dispose();
-////            }
-////            base.Dispose(disposing);
-////        }
-
-////        #region Windows Form Designer generated code
-
-////        /// <summary>
-////        /// Required method for Designer support - do not modify
-////        /// the contents of this method with the code editor.
-////        /// </summary>
-////        private void InitializeComponent()
-////        {
-////            txtItemName = new TextBox();
-////            txtPrice = new TextBox();
-////            btnSave = new Button();
-////            btnCancel = new Button();
-////            txtUnit = new TextBox();
-////            SuspendLayout();
-////            // 
-////            // txtItemName
-////            // 
-////            txtItemName.Location = new Point(119, 80);
-////            txtItemName.Name = "txtItemName";
-////            txtItemName.PlaceholderText = "Item Name";
-////            txtItemName.Size = new Size(100, 23);
-////            txtItemName.TabIndex = 0;
-////            // 
-////            // txtPrice
-////            // 
-////            txtPrice.Location = new Point(119, 162);
-////            txtPrice.Name = "txtPrice";
-////            txtPrice.PlaceholderText = "Selling Price";
-////            txtPrice.Size = new Size(100, 23);
-////            txtPrice.TabIndex = 1;
-////            // 
-////            // btnSave
-////            // 
-////            btnSave.Location = new Point(119, 213);
-////            btnSave.Name = "btnSave";
-////            btnSave.Size = new Size(124, 45);
-////            btnSave.TabIndex = 3;
-////            btnSave.Text = "Save";
-////            btnSave.UseVisualStyleBackColor = true;
-////            btnSave.Click += btnSave_Click;
-////            // 
-////            // btnCancel
-////            // 
-////            btnCancel.Location = new Point(270, 215);
-////            btnCancel.Name = "btnCancel";
-////            btnCancel.Size = new Size(127, 41);
-////            btnCancel.TabIndex = 4;
-////            btnCancel.Text = "Cancel";
-////            btnCancel.UseVisualStyleBackColor = true;
-////            btnCancel.Click += btnCancel_Click;
-////            // 
-////            // txtUnit
-////            // 
-////            txtUnit.Location = new Point(119, 118);
-////            txtUnit.Name = "txtUnit";
-////            txtUnit.PlaceholderText = "Item Unit";
-////            txtUnit.Size = new Size(100, 23);
-////            txtUnit.TabIndex = 6;
-////            // 
-////            // FrmAddItem
-////            // 
-////            AutoScaleDimensions = new SizeF(7F, 15F);
-////            AutoScaleMode = AutoScaleMode.Font;
-////            ClientSize = new Size(800, 450);
-////            Controls.Add(txtUnit);
-////            Controls.Add(btnCancel);
-////            Controls.Add(btnSave);
-////            Controls.Add(txtPrice);
-////            Controls.Add(txtItemName);
-////            Name = "FrmAddItem";
-////            Text = "FrmAddItem";
-////            ResumeLayout(false);
-////            PerformLayout();
-////        }
-
-////        #endregion
-
-////        private TextBox txtItemName;
-////        private TextBox txtPrice;
-////        private Button btnSave;
-////        private Button btnCancel;
-////        private TextBox txtUnit;
-////    }
-////}
-
-
-//namespace RBMiniHardwareSalesSystem
-//{
-//    partial class FrmAddItem
-//    {
-//        private System.ComponentModel.IContainer components = null;
-
-//        protected override void Dispose(bool disposing)
-//        {
-//            if (disposing && (components != null))
-//            {
-//                components.Dispose();
-//            }
-//            base.Dispose(disposing);
-//        }
-
-//        #region Windows Form Designer generated code
-
-//        private void InitializeComponent()
-//        {
-//            // Initialize controls
-//            txtItemName = new TextBox();
-//            txtUnit = new TextBox();
-//            txtPrice = new TextBox();
-//            btnSave = new Button();
-//            btnCancel = new Button();
-//            lblTitle = new Label();
-
-//            SuspendLayout();
-
-//            // Form Colors
-//            BackColor = Color.FromArgb(240, 240, 245); // soft gray background
-//            ClientSize = new Size(450, 300);
-//            StartPosition = FormStartPosition.CenterScreen;
-//            Text = "Add Item";
-
-//            // 
-//            // lblTitle
-//            // 
-//            lblTitle.Text = "Add New Item";
-//            lblTitle.Font = new Font("Segoe UI", 16F, FontStyle.Bold, GraphicsUnit.Point);
-//            lblTitle.ForeColor = Color.FromArgb(20, 33, 61); // deep blue text
-//            lblTitle.Location = new Point(120, 20);
-//            lblTitle.Size = new Size(250, 35);
-
-//            // 
-//            // txtItemName
-//            // 
-//            txtItemName.Location = new Point(120, 80);
-//            txtItemName.Name = "txtItemName";
-//            txtItemName.PlaceholderText = "Item Name";
-//            txtItemName.Size = new Size(200, 25);
-//            txtItemName.TabIndex = 0;
-//            txtItemName.BackColor = Color.White;
-//            txtItemName.ForeColor = Color.FromArgb(20, 33, 61);
-//            txtItemName.BorderStyle = BorderStyle.FixedSingle;
-
-//            // 
-//            // txtUnit
-//            // 
-//            txtUnit.Location = new Point(120, 120);
-//            txtUnit.Name = "txtUnit";
-//            txtUnit.PlaceholderText = "Unit (pc/kg/can/etc)";
-//            txtUnit.Size = new Size(200, 25);
-//            txtUnit.TabIndex = 1;
-//            txtUnit.BackColor = Color.White;
-//            txtUnit.ForeColor = Color.FromArgb(20, 33, 61);
-//            txtUnit.BorderStyle = BorderStyle.FixedSingle;
-
-//            // 
-//            // txtPrice
-//            // 
-//            txtPrice.Location = new Point(120, 160);
-//            txtPrice.Name = "txtPrice";
-//            txtPrice.PlaceholderText = "Selling Price";
-//            txtPrice.Size = new Size(200, 25);
-//            txtPrice.TabIndex = 2;
-//            txtPrice.BackColor = Color.White;
-//            txtPrice.ForeColor = Color.FromArgb(20, 33, 61);
-//            txtPrice.BorderStyle = BorderStyle.FixedSingle;
-
-//            // 
-//            // btnSave
-//            // 
-//            btnSave.Location = new Point(120, 210);
-//            btnSave.Name = "btnSave";
-//            btnSave.Size = new Size(95, 35);
-//            btnSave.TabIndex = 3;
-//            btnSave.Text = "Save";
-//            btnSave.BackColor = Color.FromArgb(255, 123, 0); // accent orange
-//            btnSave.ForeColor = Color.White;
-//            btnSave.FlatStyle = FlatStyle.Flat;
-//            btnSave.FlatAppearance.BorderSize = 0;
-//            btnSave.Click += btnSave_Click;
-
-//            // 
-//            // btnCancel
-//            // 
-//            btnCancel.Location = new Point(225, 210);
-//            btnCancel.Name = "btnCancel";
-//            btnCancel.Size = new Size(95, 35);
-//            btnCancel.TabIndex = 4;
-//            btnCancel.Text = "Cancel";
-//            btnCancel.BackColor = Color.FromArgb(20, 33, 61); // deep blue
-//            btnCancel.ForeColor = Color.White;
-//            btnCancel.FlatStyle = FlatStyle.Flat;
-//            btnCancel.FlatAppearance.BorderSize = 0;
-//            btnCancel.Click += btnCancel_Click;
-
-//            // Add controls
-//            Controls.Add(lblTitle);
-//            Controls.Add(txtItemName);
-//            Controls.Add(txtUnit);
-//            Controls.Add(txtPrice);
-//            Controls.Add(btnSave);
-//            Controls.Add(btnCancel);
-
-//            ResumeLayout(false);
-//            PerformLayout();
-//        }
-
-//        #endregion
-
-//        private TextBox txtItemName;
-//        private TextBox txtUnit;
-//        private TextBox txtPrice;
-//        private Button btnSave;
-//        private Button btnCancel;
-//        private Label lblTitle;
-//    }
-//}
-
+﻿
 
 
 namespace RBMiniHardwareSalesSystem
@@ -258,102 +20,248 @@ namespace RBMiniHardwareSalesSystem
 
         private void InitializeComponent()
         {
-            txtItemName = new TextBox();
-            txtUnit = new TextBox();
-            txtPrice = new TextBox();
-            txtStock = new TextBox(); // NEW FIELD
+            lblTitle = new Label();
+            cmbItemName = new ComboBox();
+            cmbDescription = new ComboBox();
+            txtSupplier = new TextBox();
+            nudStockPrice = new NumericUpDown();
+            nudQuantity = new NumericUpDown();
             btnSave = new Button();
             btnCancel = new Button();
-            lblTitle = new Label();
-
+            label1 = new Label();
+            label2 = new Label();
+            label3 = new Label();
+            label4 = new Label();
+            label5 = new Label();
+            lblBrand = new Label();
+            txtBrand = new TextBox();
+            lblDateOfDelivery = new Label();
+            dtpDateOfDelivery = new DateTimePicker();
+            ((System.ComponentModel.ISupportInitialize)nudStockPrice).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudQuantity).BeginInit();
             SuspendLayout();
-
-            // Form settings
-            BackColor = Color.FromArgb(240, 240, 245);
-            ClientSize = new Size(450, 350);
-            StartPosition = FormStartPosition.CenterScreen;
-            Text = "Add Item";
-
-            // Title
-            lblTitle.Text = "Add New Item";
-            lblTitle.Font = new Font("Segoe UI", 16F, FontStyle.Bold, GraphicsUnit.Point);
+            // 
+            // lblTitle
+            // 
+            lblTitle.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
             lblTitle.ForeColor = Color.FromArgb(20, 33, 61);
-            lblTitle.Location = new Point(120, 20);
-            lblTitle.Size = new Size(250, 35);
-
-            // Item Name
-            txtItemName.Location = new Point(120, 80);
-            txtItemName.PlaceholderText = "Item Name";
-            txtItemName.Size = new Size(200, 25);
-            txtItemName.BackColor = Color.White;
-            txtItemName.ForeColor = Color.FromArgb(20, 33, 61);
-            txtItemName.BorderStyle = BorderStyle.FixedSingle;
-
-            // Unit
-            txtUnit.Location = new Point(120, 120);
-            txtUnit.PlaceholderText = "Unit (pc/kg/etc)";
-            txtUnit.Size = new Size(200, 25);
-            txtUnit.BackColor = Color.White;
-            txtUnit.ForeColor = Color.FromArgb(20, 33, 61);
-            txtUnit.BorderStyle = BorderStyle.FixedSingle;
-
-            // Price
-            txtPrice.Location = new Point(120, 160);
-            txtPrice.PlaceholderText = "Selling Price";
-            txtPrice.Size = new Size(200, 25);
-            txtPrice.BackColor = Color.White;
-            txtPrice.ForeColor = Color.FromArgb(20, 33, 61);
-            txtPrice.BorderStyle = BorderStyle.FixedSingle;
-
-            // Stock
-            txtStock.Location = new Point(120, 200);
-            txtStock.PlaceholderText = "Quantity In Stock";
-            txtStock.Size = new Size(200, 25);
-            txtStock.BackColor = Color.White;
-            txtStock.ForeColor = Color.FromArgb(20, 33, 61);
-            txtStock.BorderStyle = BorderStyle.FixedSingle;
-
-            // Save Button
-            btnSave.Location = new Point(120, 250);
-            btnSave.Size = new Size(95, 35);
-            btnSave.Text = "Save";
+            lblTitle.Location = new Point(128, 9);
+            lblTitle.Name = "lblTitle";
+            lblTitle.Size = new Size(166, 35);
+            lblTitle.TabIndex = 0;
+            lblTitle.Text = "Add New Item";
+            // 
+            // cmbItemName
+            // 
+            cmbItemName.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
+            cmbItemName.AutoCompleteSource = AutoCompleteSource.ListItems;
+            cmbItemName.Location = new Point(88, 84);
+            cmbItemName.Name = "cmbItemName";
+            cmbItemName.Size = new Size(250, 23);
+            cmbItemName.TabIndex = 1;
+            cmbItemName.SelectedIndexChanged += cmbItemName_SelectedIndexChanged;
+            cmbItemName.TextChanged += cmbItemName_TextChanged;
+            // 
+            // cmbDescription
+            // 
+            cmbDescription.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
+            cmbDescription.AutoCompleteSource = AutoCompleteSource.ListItems;
+            cmbDescription.Location = new Point(88, 138);
+            cmbDescription.Name = "cmbDescription";
+            cmbDescription.Size = new Size(250, 23);
+            cmbDescription.TabIndex = 2;
+            cmbDescription.SelectedIndexChanged += cmbDescription_SelectedIndexChanged;
+            cmbDescription.TextChanged += cmbDescription_TextChanged;
+            // 
+            // txtSupplier
+            // 
+            txtSupplier.Location = new Point(88, 195);
+            txtSupplier.Name = "txtSupplier";
+            txtSupplier.PlaceholderText = "Enter Supplier Name";
+            txtSupplier.Size = new Size(250, 23);
+            txtSupplier.TabIndex = 3;
+            // 
+            // nudStockPrice
+            // 
+            nudStockPrice.DecimalPlaces = 2;
+            nudStockPrice.Location = new Point(88, 312);
+            nudStockPrice.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            nudStockPrice.Name = "nudStockPrice";
+            nudStockPrice.Size = new Size(250, 23);
+            nudStockPrice.TabIndex = 4;
+            // 
+            // nudQuantity
+            // 
+            nudQuantity.Location = new Point(88, 423);
+            nudQuantity.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            nudQuantity.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudQuantity.Name = "nudQuantity";
+            nudQuantity.Size = new Size(250, 23);
+            nudQuantity.TabIndex = 5;
+            nudQuantity.Value = new decimal(new int[] { 1, 0, 0, 0 });
+            // 
+            // btnSave
+            // 
             btnSave.BackColor = Color.FromArgb(255, 123, 0);
-            btnSave.ForeColor = Color.White;
-            btnSave.FlatStyle = FlatStyle.Flat;
             btnSave.FlatAppearance.BorderSize = 0;
+            btnSave.FlatStyle = FlatStyle.Flat;
+            btnSave.ForeColor = Color.White;
+            btnSave.Location = new Point(88, 466);
+            btnSave.Name = "btnSave";
+            btnSave.Size = new Size(250, 35);
+            btnSave.TabIndex = 6;
+            btnSave.Text = "Save";
+            btnSave.UseVisualStyleBackColor = false;
             btnSave.Click += btnSave_Click;
-
-            // Cancel Button
-            btnCancel.Location = new Point(225, 250);
-            btnCancel.Size = new Size(95, 35);
-            btnCancel.Text = "Cancel";
+            // 
+            // btnCancel
+            // 
             btnCancel.BackColor = Color.FromArgb(20, 33, 61);
-            btnCancel.ForeColor = Color.White;
-            btnCancel.FlatStyle = FlatStyle.Flat;
             btnCancel.FlatAppearance.BorderSize = 0;
+            btnCancel.FlatStyle = FlatStyle.Flat;
+            btnCancel.ForeColor = Color.White;
+            btnCancel.Location = new Point(88, 507);
+            btnCancel.Name = "btnCancel";
+            btnCancel.Size = new Size(250, 35);
+            btnCancel.TabIndex = 7;
+            btnCancel.Text = "Cancel";
+            btnCancel.UseVisualStyleBackColor = false;
             btnCancel.Click += btnCancel_Click;
-
-            // Add controls
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(88, 66);
+            label1.Name = "label1";
+            label1.Size = new Size(66, 15);
+            label1.TabIndex = 8;
+            label1.Text = "Item Name";
+            label1.Click += label1_Click;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(88, 120);
+            label2.Name = "label2";
+            label2.Size = new Size(94, 15);
+            label2.TabIndex = 9;
+            label2.Text = "Item Description";
+            label2.Click += label2_Click;
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(88, 177);
+            label3.Name = "label3";
+            label3.Size = new Size(50, 15);
+            label3.TabIndex = 10;
+            label3.Text = "Supplier";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Location = new Point(88, 294);
+            label4.Name = "label4";
+            label4.Size = new Size(84, 15);
+            label4.TabIndex = 11;
+            label4.Text = "Inventory Cost";
+            label4.Click += label4_Click;
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Location = new Point(88, 405);
+            label5.Name = "label5";
+            label5.Size = new Size(53, 15);
+            label5.TabIndex = 12;
+            label5.Text = "Quantity";
+            label5.Click += label5_Click;
+            // 
+            // lblBrand
+            // 
+            lblBrand.AutoSize = true;
+            lblBrand.Location = new Point(88, 233);
+            lblBrand.Name = "lblBrand";
+            lblBrand.Size = new Size(38, 15);
+            lblBrand.TabIndex = 13;
+            lblBrand.Text = "Brand";
+            // 
+            // txtBrand
+            // 
+            txtBrand.Location = new Point(88, 251);
+            txtBrand.Name = "txtBrand";
+            txtBrand.PlaceholderText = "Enter Brand";
+            txtBrand.Size = new Size(250, 23);
+            txtBrand.TabIndex = 14;
+            // 
+            // lblDateOfDelivery
+            // 
+            lblDateOfDelivery.AutoSize = true;
+            lblDateOfDelivery.Location = new Point(88, 351);
+            lblDateOfDelivery.Name = "lblDateOfDelivery";
+            lblDateOfDelivery.Size = new Size(90, 15);
+            lblDateOfDelivery.TabIndex = 15;
+            lblDateOfDelivery.Text = "Date of Delivery";
+            lblDateOfDelivery.Click += lblDateOfDelivery_Click;
+            // 
+            // dtpDateOfDelivery
+            // 
+            dtpDateOfDelivery.Format = DateTimePickerFormat.Short;
+            dtpDateOfDelivery.Location = new Point(88, 369);
+            dtpDateOfDelivery.Name = "dtpDateOfDelivery";
+            dtpDateOfDelivery.ShowCheckBox = true;
+            dtpDateOfDelivery.Size = new Size(250, 23);
+            dtpDateOfDelivery.TabIndex = 16;
+            // 
+            // FrmAddItem
+            // 
+            BackColor = Color.FromArgb(240, 240, 245);
+            ClientSize = new Size(425, 567);
+            Controls.Add(label5);
+            Controls.Add(label4);
+            Controls.Add(label3);
+            Controls.Add(label2);
+            Controls.Add(label1);
             Controls.Add(lblTitle);
-            Controls.Add(txtItemName);
-            Controls.Add(txtUnit);
-            Controls.Add(txtPrice);
-            Controls.Add(txtStock); // add new control
+            Controls.Add(cmbItemName);
+            Controls.Add(cmbDescription);
+            Controls.Add(txtSupplier);
+            Controls.Add(nudStockPrice);
+            Controls.Add(nudQuantity);
             Controls.Add(btnSave);
             Controls.Add(btnCancel);
-
+            Controls.Add(lblBrand);
+            Controls.Add(txtBrand);
+            Controls.Add(lblDateOfDelivery);
+            Controls.Add(dtpDateOfDelivery);
+            Name = "FrmAddItem";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Add Item";
+            ((System.ComponentModel.ISupportInitialize)nudStockPrice).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudQuantity).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private TextBox txtItemName;
-        private TextBox txtUnit;
-        private TextBox txtPrice;
-        private TextBox txtStock; // NEW FIELD
+        private Label lblTitle;
+        private ComboBox cmbItemName;
+        private ComboBox cmbDescription;
+        private TextBox txtSupplier;
+        private NumericUpDown nudStockPrice;
+        private NumericUpDown nudQuantity;
         private Button btnSave;
         private Button btnCancel;
-        private Label lblTitle;
+        private Label label1;
+        private Label label2;
+        private Label label3;
+        private Label label4;
+        private Label label5;
+        private Label lblBrand;
+        private TextBox txtBrand;
+        private Label lblDateOfDelivery;
+        private DateTimePicker dtpDateOfDelivery;
+
     }
 }

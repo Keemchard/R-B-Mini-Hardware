@@ -1,159 +1,4 @@
-﻿//using System;
-//using System.Data.OleDb;
-//using System.Windows.Forms;
-
-//namespace RBMiniHardwareSalesSystem
-//{
-//    public partial class FrmLogin : Form
-//    {
-//        public FrmLogin()
-//        {
-//            InitializeComponent(); // this links to the Designer controls
-//        }
-
-//        private void btnLogin_Click(object sender, EventArgs e)
-//        {
-//            string username = txtUsername.Text.Trim();
-//            string password = txtPassword.Text.Trim();
-
-//            if (username == "" || password == "")
-//            {
-//                MessageBox.Show("Please enter username and password.");
-//                return;
-//            }
-
-//            using (OleDbConnection conn = Database.GetConnection())
-//            {
-//                try
-//                {
-//                    conn.Open();
-//                    string query = "SELECT * FROM Users WHERE Username=@username AND Password=@password";
-//                    using (OleDbCommand cmd = new OleDbCommand(query, conn))
-//                    {
-//                        cmd.Parameters.AddWithValue("@username", username);
-//                        cmd.Parameters.AddWithValue("@password", password);
-
-//                        OleDbDataReader reader = cmd.ExecuteReader();
-//                        if (reader.HasRows)
-//                        {
-//                            MessageBox.Show("Login successful!");
-//                            // TODO: Open main form
-//                        }
-//                        else
-//                        {
-//                            MessageBox.Show("Invalid username or password.");
-//                        }
-//                    }
-//                }
-//                catch (Exception ex)
-//                {
-//                    MessageBox.Show("Database error: " + ex.Message);
-//                }
-//            }
-//        }
-
-//        private void InitializeComponent()
-//        {
-//            txtUsername = new TextBox();
-//            txtPassword = new TextBox();
-//            btnLogin = new Button();
-//            btnSignup = new Button();
-//            SuspendLayout();
-//            // 
-//            // txtUsername
-//            // 
-//            txtUsername.Location = new Point(198, 128);
-//            txtUsername.Name = "txtUsername";
-//            txtUsername.PlaceholderText = "Username";
-//            txtUsername.Size = new Size(100, 23);
-//            txtUsername.TabIndex = 0;
-//            // 
-//            // txtPassword
-//            // 
-//            txtPassword.Location = new Point(198, 178);
-//            txtPassword.Name = "txtPassword";
-//            txtPassword.PlaceholderText = "Password";
-//            txtPassword.Size = new Size(100, 23);
-//            txtPassword.TabIndex = 1;
-//            // 
-//            // btnLogin
-//            // 
-//            btnLogin.Location = new Point(151, 228);
-//            btnLogin.Name = "btnLogin";
-//            btnLogin.Size = new Size(75, 23);
-//            btnLogin.TabIndex = 2;
-//            btnLogin.Text = "Login";
-//            btnLogin.UseVisualStyleBackColor = true;
-//            btnLogin.Click += btnLogin_Click_1;
-//            // 
-//            // btnSignup
-//            // 
-//            btnSignup.Location = new Point(270, 228);
-//            btnSignup.Name = "btnSignup";
-//            btnSignup.Size = new Size(75, 23);
-//            btnSignup.TabIndex = 3;
-//            btnSignup.Text = "Signup";
-//            btnSignup.UseVisualStyleBackColor = true;
-//            btnSignup.Click += btnSignup_Click_1;
-//            // 
-//            // FrmLogin
-//            // 
-//            ClientSize = new Size(520, 464);
-//            Controls.Add(btnSignup);
-//            Controls.Add(btnLogin);
-//            Controls.Add(txtPassword);
-//            Controls.Add(txtUsername);
-//            Name = "FrmLogin";
-//            ResumeLayout(false);
-//            PerformLayout();
-
-//        }
-
-//        private void btnSignup_Click(object sender, EventArgs e)
-//        {
-//            MessageBox.Show("Signup clicked.");
-//        }
-
-//        private void btnLogin_Click_1(object sender, EventArgs e)
-//        {
-//            using (OleDbConnection con = Database.GetConnection())
-//            {
-//                con.Open();
-
-//                OleDbCommand cmd = new OleDbCommand(
-//                    "SELECT COUNT(*) FROM Users WHERE Username=? AND [Password]=?", con);
-
-//                cmd.Parameters.AddWithValue("?", txtUsername.Text);
-//                cmd.Parameters.AddWithValue("?", txtPassword.Text);
-
-//                int count = (int)cmd.ExecuteScalar();
-
-//                if (count > 0)
-//                {
-//                    FrmItems frm = new FrmItems();
-//                    frm.Show();
-//                    this.Hide();
-//                }
-//                else
-//                {
-//                    MessageBox.Show("Invalid username or password");
-//                }
-//            }
-//        }
-
-//        private TextBox txtUsername;
-//        private Button btnLogin;
-//        private Button btnSignup;
-//        private TextBox txtPassword;
-
-//        private void btnSignup_Click_1(object sender, EventArgs e)
-//        {
-//            FrmSignup frm = new FrmSignup();
-//            frm.Show();
-//            this.Hide();
-//        }
-//    }
-//}
+﻿
 
 using System;
 using System.Data.OleDb;
@@ -192,7 +37,8 @@ namespace RBMiniHardwareSalesSystem
 
                 if (count > 0)
                 {
-                    FrmItems frm = new FrmItems();
+                    //FrmItems frm = new FrmItems();
+                    FrmHomeDashboard frm = new FrmHomeDashboard();
                     frm.Show();
                     this.Hide();
                 }
@@ -220,7 +66,6 @@ namespace RBMiniHardwareSalesSystem
             txtUsername = new TextBox();
             txtPassword = new TextBox();
             btnLogin = new Button();
-            btnSignup = new Button();
             pictureBox1 = new PictureBox();
             contextMenuStrip1 = new ContextMenuStrip(components);
             card.SuspendLayout();
@@ -243,7 +88,6 @@ namespace RBMiniHardwareSalesSystem
             card.Controls.Add(txtUsername);
             card.Controls.Add(txtPassword);
             card.Controls.Add(btnLogin);
-            card.Controls.Add(btnSignup);
             card.Location = new Point(12, 83);
             card.Name = "card";
             card.Size = new Size(391, 386);
@@ -295,17 +139,6 @@ namespace RBMiniHardwareSalesSystem
             btnLogin.UseVisualStyleBackColor = false;
             btnLogin.Click += btnLogin_Click;
             // 
-            // btnSignup
-            // 
-            btnSignup.FlatStyle = FlatStyle.Flat;
-            btnSignup.Font = new Font("Segoe UI", 9F);
-            btnSignup.Location = new Point(42, 306);
-            btnSignup.Name = "btnSignup";
-            btnSignup.Size = new Size(302, 46);
-            btnSignup.TabIndex = 3;
-            btnSignup.Text = "Create Account";
-            btnSignup.Click += btnSignup_Click;
-            // 
             // pictureBox1
             // 
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
@@ -349,7 +182,6 @@ namespace RBMiniHardwareSalesSystem
         private Label label1;
         private ContextMenuStrip contextMenuStrip1;
         private System.ComponentModel.IContainer components;
-        private Button btnSignup;
 
         private void pictureBox1_Click(object sender, EventArgs e)
         {

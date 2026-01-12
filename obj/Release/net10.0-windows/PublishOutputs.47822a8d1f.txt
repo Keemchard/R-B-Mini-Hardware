@@ -1,0 +1,9 @@
+C:\Users\Keemchard Tamio\Desktop\Publish4\RBMiniHardwareSalesSystem.exe
+C:\Users\Keemchard Tamio\Desktop\Publish4\RBMiniHardware.accdb
+C:\Users\Keemchard Tamio\Desktop\Publish4\RBMiniHardwareSalesSystem.dll
+C:\Users\Keemchard Tamio\Desktop\Publish4\RBMiniHardwareSalesSystem.deps.json
+C:\Users\Keemchard Tamio\Desktop\Publish4\RBMiniHardwareSalesSystem.runtimeconfig.json
+C:\Users\Keemchard Tamio\Desktop\Publish4\RBMiniHardwareSalesSystem.pdb
+C:\Users\Keemchard Tamio\Desktop\Publish4\cs\RBMiniHardwareSalesSystem.resources.dll
+C:\Users\Keemchard Tamio\Desktop\Publish4\System.Data.OleDb.dll
+C:\Users\Keemchard Tamio\Desktop\Publish4\runtimes\win\lib\net10.0\System.Data.OleDb.dll

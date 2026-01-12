@@ -1,46 +1,4 @@
-﻿//using System;
-//using System.Collections.Generic;
-//using System.ComponentModel;
-//using System.Data;
-//using System.Data.OleDb;
-//using System.Drawing;
-//using System.Text;
-//using System.Windows.Forms;
-
-//namespace RBMiniHardwareSalesSystem
-//{
-//    public partial class FrmSignup : Form
-//    {
-//        public FrmSignup()
-//        {
-//            InitializeComponent();
-
-//        }
-
-//        private void btnCreate_Click(object sender, EventArgs e)
-//        {
-//            using (OleDbConnection con = Database.GetConnection())
-//            {
-//                con.Open();
-
-//                OleDbCommand cmd = new OleDbCommand(
-//                    "INSERT INTO Users (Username, [Password]) VALUES (?, ?)", con);
-
-//                cmd.Parameters.AddWithValue("?", txtUsername.Text);
-//                cmd.Parameters.AddWithValue("?", txtPassword.Text);
-
-//                cmd.ExecuteNonQuery();
-
-//                MessageBox.Show("Account created successfully!");
-
-//                FrmLogin frm = new FrmLogin();
-//                frm.Show();
-//                this.Hide();
-//            }
-//        }
-//    }
-//}
-
+﻿
 
 using System;
 using System.Data.OleDb;

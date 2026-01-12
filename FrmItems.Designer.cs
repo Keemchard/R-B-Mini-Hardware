@@ -1,115 +1,294 @@
-﻿//namespace RBMiniHardwareSalesSystem
+﻿
+
+//namespace RBMiniHardwareSalesSystem
 //{
 //    partial class FrmItems
 //    {
-//        /// <summary>
-//        /// Required designer variable.
-//        /// </summary>
 //        private System.ComponentModel.IContainer components = null;
 
-//        /// <summary>
-//        /// Clean up any resources being used.
-//        /// </summary>
-//        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
 //        protected override void Dispose(bool disposing)
 //        {
 //            if (disposing && (components != null))
-//            {
 //                components.Dispose();
-//            }
 //            base.Dispose(disposing);
 //        }
 
-//        #region Windows Form Designer generated code
-
-//        /// <summary>
-//        /// Required method for Designer support - do not modify
-//        /// the contents of this method with the code editor.
-//        /// </summary>
 //        private void InitializeComponent()
 //        {
 //            dgvItems = new DataGridView();
 //            btnAddItem = new Button();
-//            btnPurchase = new Button();
-//            btnLogout = new Button();
 //            txtSearch = new TextBox();
+//            lblTitle = new Label();
+//            lblItemName = new Label();
+//            cmbEditItemName = new ComboBox();
+//            lblDescription = new Label();
+//            cmbEditDescription = new ComboBox();
+//            lblBrand = new Label();
+//            txtBrand = new TextBox();
+//            lblSupplier = new Label();
+//            txtSupplier = new TextBox();
+//            lblStockPrice = new Label();
+//            nudStockPrice = new NumericUpDown();
+//            lblQuantity = new Label();
+//            nudQuantity = new NumericUpDown();
+//            lblDateOfDelivery = new Label();
+//            dtpDateOfDelivery = new DateTimePicker();
+//            btnUpdateItem = new Button();
+//            groupBox1 = new GroupBox();
 //            ((System.ComponentModel.ISupportInitialize)dgvItems).BeginInit();
+//            ((System.ComponentModel.ISupportInitialize)nudStockPrice).BeginInit();
+//            ((System.ComponentModel.ISupportInitialize)nudQuantity).BeginInit();
+//            groupBox1.SuspendLayout();
 //            SuspendLayout();
 //            // 
 //            // dgvItems
 //            // 
-//            dgvItems.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-//            dgvItems.Location = new Point(28, 12);
+//            dgvItems.AllowUserToAddRows = false;
+//            dgvItems.AllowUserToDeleteRows = false;
+//            dgvItems.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+//            dgvItems.Location = new Point(28, 58);
+//            dgvItems.MultiSelect = false;
 //            dgvItems.Name = "dgvItems";
-//            dgvItems.Size = new Size(1076, 312);
+//            dgvItems.ReadOnly = true;
+//            dgvItems.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+//            dgvItems.Size = new Size(1066, 312);
 //            dgvItems.TabIndex = 0;
+//            dgvItems.CellClick += dgvItems_CellClick;
 //            // 
 //            // btnAddItem
 //            // 
-//            btnAddItem.Location = new Point(28, 383);
+//            btnAddItem.BackColor = Color.FromArgb(230, 126, 34);
+//            btnAddItem.FlatStyle = FlatStyle.Flat;
+//            btnAddItem.ForeColor = Color.White;
+//            btnAddItem.Location = new Point(28, 376);
 //            btnAddItem.Name = "btnAddItem";
-//            btnAddItem.Size = new Size(75, 23);
-//            btnAddItem.TabIndex = 2;
+//            btnAddItem.Size = new Size(340, 38);
+//            btnAddItem.TabIndex = 1;
 //            btnAddItem.Text = "Add Item";
-//            btnAddItem.UseVisualStyleBackColor = true;
+//            btnAddItem.UseVisualStyleBackColor = false;
 //            btnAddItem.Click += btnAddItem_Click;
-//            // 
-//            // btnPurchase
-//            // 
-//            btnPurchase.Location = new Point(28, 461);
-//            btnPurchase.Name = "btnPurchase";
-//            btnPurchase.Size = new Size(75, 23);
-//            btnPurchase.TabIndex = 3;
-//            btnPurchase.Text = "Purchase";
-//            btnPurchase.UseVisualStyleBackColor = true;
-//            btnPurchase.Click += btnPurchase_Click;
-//            // 
-//            // btnLogout
-//            // 
-//            btnLogout.Location = new Point(109, 461);
-//            btnLogout.Name = "btnLogout";
-//            btnLogout.Size = new Size(75, 23);
-//            btnLogout.TabIndex = 4;
-//            btnLogout.Text = "Logout";
-//            btnLogout.UseVisualStyleBackColor = true;
-//            btnLogout.Click += button1_Click;
 //            // 
 //            // txtSearch
 //            // 
-//            txtSearch.Location = new Point(28, 330);
+//            txtSearch.Location = new Point(859, 12);
+//            txtSearch.Multiline = true;
 //            txtSearch.Name = "txtSearch";
-//            txtSearch.PlaceholderText = "Search";
-//            txtSearch.Size = new Size(100, 23);
-//            txtSearch.TabIndex = 6;
-//            txtSearch.TextChanged += txtSearch_TextChanged_1;
+//            txtSearch.PlaceholderText = "Search Item...";
+//            txtSearch.Size = new Size(233, 40);
+//            txtSearch.TabIndex = 5;
+//            txtSearch.TextChanged += txtSearch_TextChanged;
+//            // 
+//            // lblTitle
+//            // 
+//            lblTitle.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+//            lblTitle.ForeColor = Color.FromArgb(44, 62, 80);
+//            lblTitle.Location = new Point(25, 12);
+//            lblTitle.Name = "lblTitle";
+//            lblTitle.Size = new Size(400, 40);
+//            lblTitle.TabIndex = 6;
+//            lblTitle.Text = "RB Mini Hardware - Items";
+//            // 
+//            // lblItemName
+//            // 
+//            lblItemName.Location = new Point(31, 30);
+//            lblItemName.Name = "lblItemName";
+//            lblItemName.Size = new Size(80, 23);
+//            lblItemName.TabIndex = 0;
+//            lblItemName.Text = "Item Name:";
+//            // 
+//            // cmbEditItemName
+//            // 
+//            cmbEditItemName.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
+//            cmbEditItemName.AutoCompleteSource = AutoCompleteSource.ListItems;
+//            cmbEditItemName.Location = new Point(142, 30);
+//            cmbEditItemName.Name = "cmbEditItemName";
+//            cmbEditItemName.Size = new Size(235, 23);
+//            cmbEditItemName.TabIndex = 1;
+//            cmbEditItemName.SelectedIndexChanged += cmbEditItemName_SelectedIndexChanged;
+//            cmbEditItemName.TextChanged += cmbEditItemName_TextChanged;
+//            // 
+//            // lblDescription
+//            // 
+//            lblDescription.Location = new Point(31, 59);
+//            lblDescription.Name = "lblDescription";
+//            lblDescription.Size = new Size(80, 23);
+//            lblDescription.TabIndex = 2;
+//            lblDescription.Text = "Description:";
+//            // 
+//            // cmbEditDescription
+//            // 
+//            cmbEditDescription.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
+//            cmbEditDescription.AutoCompleteSource = AutoCompleteSource.ListItems;
+//            cmbEditDescription.Location = new Point(142, 59);
+//            cmbEditDescription.Name = "cmbEditDescription";
+//            cmbEditDescription.Size = new Size(235, 23);
+//            cmbEditDescription.TabIndex = 3;
+//            cmbEditDescription.SelectedIndexChanged += cmbEditDescription_SelectedIndexChanged;
+//            cmbEditDescription.TextChanged += cmbEditDescription_TextChanged;
+//            // 
+//            // lblBrand
+//            // 
+//            lblBrand.Location = new Point(31, 88);
+//            lblBrand.Name = "lblBrand";
+//            lblBrand.Size = new Size(80, 23);
+//            lblBrand.TabIndex = 4;
+//            lblBrand.Text = "Brand:";
+//            // 
+//            // txtBrand
+//            // 
+//            txtBrand.Location = new Point(142, 88);
+//            txtBrand.Name = "txtBrand";
+//            txtBrand.Size = new Size(235, 23);
+//            txtBrand.TabIndex = 5;
+//            // 
+//            // lblSupplier
+//            // 
+//            lblSupplier.Location = new Point(31, 117);
+//            lblSupplier.Name = "lblSupplier";
+//            lblSupplier.Size = new Size(80, 23);
+//            lblSupplier.TabIndex = 6;
+//            lblSupplier.Text = "Supplier:";
+//            // 
+//            // txtSupplier
+//            // 
+//            txtSupplier.Location = new Point(142, 117);
+//            txtSupplier.Name = "txtSupplier";
+//            txtSupplier.Size = new Size(235, 23);
+//            txtSupplier.TabIndex = 7;
+//            // 
+//            // lblStockPrice
+//            // 
+//            lblStockPrice.Location = new Point(31, 146);
+//            lblStockPrice.Name = "lblStockPrice";
+//            lblStockPrice.Size = new Size(98, 23);
+//            lblStockPrice.TabIndex = 8;
+//            lblStockPrice.Text = "Inventory Cost:";
+//            // 
+//            // nudStockPrice
+//            // 
+//            nudStockPrice.DecimalPlaces = 2;
+//            nudStockPrice.Location = new Point(142, 146);
+//            nudStockPrice.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+//            nudStockPrice.Name = "nudStockPrice";
+//            nudStockPrice.Size = new Size(235, 23);
+//            nudStockPrice.TabIndex = 9;
+//            // 
+//            // lblQuantity
+//            // 
+//            lblQuantity.Location = new Point(31, 175);
+//            lblQuantity.Name = "lblQuantity";
+//            lblQuantity.Size = new Size(80, 23);
+//            lblQuantity.TabIndex = 10;
+//            lblQuantity.Text = "Quantity:";
+//            // 
+//            // nudQuantity
+//            // 
+//            nudQuantity.Location = new Point(142, 175);
+//            nudQuantity.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+//            nudQuantity.Name = "nudQuantity";
+//            nudQuantity.Size = new Size(235, 23);
+//            nudQuantity.TabIndex = 11;
+//            // 
+//            // lblDateOfDelivery
+//            // 
+//            lblDateOfDelivery.Location = new Point(31, 204);
+//            lblDateOfDelivery.Name = "lblDateOfDelivery";
+//            lblDateOfDelivery.Size = new Size(100, 23);
+//            lblDateOfDelivery.TabIndex = 12;
+//            lblDateOfDelivery.Text = "Date of Delivery:";
+//            // 
+//            // dtpDateOfDelivery
+//            // 
+//            dtpDateOfDelivery.Location = new Point(142, 204);
+//            dtpDateOfDelivery.Name = "dtpDateOfDelivery";
+//            dtpDateOfDelivery.Size = new Size(235, 23);
+//            dtpDateOfDelivery.TabIndex = 13;
+//            // 
+//            // btnUpdateItem
+//            // 
+//            btnUpdateItem.BackColor = Color.FromArgb(230, 126, 34);
+//            btnUpdateItem.FlatStyle = FlatStyle.Flat;
+//            btnUpdateItem.ForeColor = Color.White;
+//            btnUpdateItem.Location = new Point(31, 233);
+//            btnUpdateItem.Name = "btnUpdateItem";
+//            btnUpdateItem.Size = new Size(346, 39);
+//            btnUpdateItem.TabIndex = 14;
+//            btnUpdateItem.Text = "Update Item";
+//            btnUpdateItem.UseVisualStyleBackColor = false;
+//            btnUpdateItem.Click += btnUpdateItem_Click;
+//            // 
+//            // groupBox1
+//            // 
+//            groupBox1.Controls.Add(lblItemName);
+//            groupBox1.Controls.Add(cmbEditItemName);
+//            groupBox1.Controls.Add(lblDescription);
+//            groupBox1.Controls.Add(cmbEditDescription);
+//            groupBox1.Controls.Add(lblBrand);
+//            groupBox1.Controls.Add(txtBrand);
+//            groupBox1.Controls.Add(lblSupplier);
+//            groupBox1.Controls.Add(txtSupplier);
+//            groupBox1.Controls.Add(lblStockPrice);
+//            groupBox1.Controls.Add(nudStockPrice);
+//            groupBox1.Controls.Add(lblQuantity);
+//            groupBox1.Controls.Add(nudQuantity);
+//            groupBox1.Controls.Add(lblDateOfDelivery);
+//            groupBox1.Controls.Add(dtpDateOfDelivery);
+//            groupBox1.Controls.Add(btnUpdateItem);
+//            groupBox1.Location = new Point(669, 376);
+//            groupBox1.Name = "groupBox1";
+//            groupBox1.Size = new Size(425, 292);
+//            groupBox1.TabIndex = 18;
+//            groupBox1.TabStop = false;
+//            groupBox1.Text = "Edit Item";
+//            groupBox1.Enter += groupBox1_Enter;
 //            // 
 //            // FrmItems
 //            // 
 //            AutoScaleDimensions = new SizeF(7F, 15F);
 //            AutoScaleMode = AutoScaleMode.Font;
-//            ClientSize = new Size(1139, 585);
-//            Controls.Add(txtSearch);
-//            Controls.Add(btnLogout);
-//            Controls.Add(btnPurchase);
-//            Controls.Add(btnAddItem);
+//            ClientSize = new Size(1124, 696);
+//            Controls.Add(groupBox1);
 //            Controls.Add(dgvItems);
+//            Controls.Add(btnAddItem);
+//            Controls.Add(txtSearch);
+//            Controls.Add(lblTitle);
 //            Name = "FrmItems";
-//            Text = "FrmItems";
+//            Text = "RB Mini Hardware - POS";
 //            Load += FrmItems_Load;
 //            ((System.ComponentModel.ISupportInitialize)dgvItems).EndInit();
+//            ((System.ComponentModel.ISupportInitialize)nudStockPrice).EndInit();
+//            ((System.ComponentModel.ISupportInitialize)nudQuantity).EndInit();
+//            groupBox1.ResumeLayout(false);
+//            groupBox1.PerformLayout();
 //            ResumeLayout(false);
 //            PerformLayout();
 //        }
 
-//        #endregion
-
+//        // ================== Controls ==================
 //        private DataGridView dgvItems;
 //        private Button btnAddItem;
-//        private Button btnPurchase;
-//        private Button btnLogout;
 //        private TextBox txtSearch;
+//        private Label lblTitle;
+
+//        private Label lblItemName;
+//        private ComboBox cmbEditItemName;
+//        private Label lblDescription;
+//        private ComboBox cmbEditDescription;
+//        private Label lblBrand;
+//        private TextBox txtBrand;
+//        private Label lblSupplier;
+//        private TextBox txtSupplier;
+//        private Label lblStockPrice;
+//        private NumericUpDown nudStockPrice;
+//        private Label lblQuantity;
+//        private NumericUpDown nudQuantity;
+//        private Label lblDateOfDelivery;
+//        private DateTimePicker dtpDateOfDelivery;
+//        private Button btnUpdateItem;
+//        private GroupBox groupBox1;
 //    }
 //}
+
 
 
 namespace RBMiniHardwareSalesSystem
@@ -121,9 +300,7 @@ namespace RBMiniHardwareSalesSystem
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
-            {
                 components.Dispose();
-            }
             base.Dispose(disposing);
         }
 
@@ -131,11 +308,8 @@ namespace RBMiniHardwareSalesSystem
         {
             dgvItems = new DataGridView();
             btnAddItem = new Button();
-            btnPurchase = new Button();
-            btnLogout = new Button();
             txtSearch = new TextBox();
             lblTitle = new Label();
-            btnSalesMonitoring = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvItems).BeginInit();
             SuspendLayout();
             // 
@@ -144,93 +318,55 @@ namespace RBMiniHardwareSalesSystem
             dgvItems.AllowUserToAddRows = false;
             dgvItems.AllowUserToDeleteRows = false;
             dgvItems.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dgvItems.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvItems.Location = new Point(28, 60);
+            dgvItems.Location = new Point(26, 71);
             dgvItems.MultiSelect = false;
             dgvItems.Name = "dgvItems";
             dgvItems.ReadOnly = true;
             dgvItems.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvItems.Size = new Size(1076, 312);
+            dgvItems.Size = new Size(1066, 424);
             dgvItems.TabIndex = 0;
+            dgvItems.CellClick += dgvItems_CellClick;
             // 
             // btnAddItem
             // 
             btnAddItem.BackColor = Color.FromArgb(230, 126, 34);
             btnAddItem.FlatStyle = FlatStyle.Flat;
             btnAddItem.ForeColor = Color.White;
-            btnAddItem.Location = new Point(28, 410);
+            btnAddItem.Location = new Point(26, 512);
             btnAddItem.Name = "btnAddItem";
-            btnAddItem.Size = new Size(100, 30);
-            btnAddItem.TabIndex = 2;
+            btnAddItem.Size = new Size(340, 38);
+            btnAddItem.TabIndex = 1;
             btnAddItem.Text = "Add Item";
             btnAddItem.UseVisualStyleBackColor = false;
             btnAddItem.Click += btnAddItem_Click;
             // 
-            // btnPurchase
-            // 
-            btnPurchase.BackColor = Color.FromArgb(230, 126, 34);
-            btnPurchase.FlatStyle = FlatStyle.Flat;
-            btnPurchase.ForeColor = Color.White;
-            btnPurchase.Location = new Point(140, 410);
-            btnPurchase.Name = "btnPurchase";
-            btnPurchase.Size = new Size(100, 30);
-            btnPurchase.TabIndex = 3;
-            btnPurchase.Text = "Purchase";
-            btnPurchase.UseVisualStyleBackColor = false;
-            btnPurchase.Click += btnPurchase_Click;
-            // 
-            // btnLogout
-            // 
-            btnLogout.BackColor = Color.FromArgb(192, 57, 43);
-            btnLogout.FlatStyle = FlatStyle.Flat;
-            btnLogout.ForeColor = Color.White;
-            btnLogout.Location = new Point(252, 410);
-            btnLogout.Name = "btnLogout";
-            btnLogout.Size = new Size(100, 30);
-            btnLogout.TabIndex = 4;
-            btnLogout.Text = "Logout";
-            btnLogout.UseVisualStyleBackColor = false;
-            btnLogout.Click += btnLogout_Click;
-            // 
             // txtSearch
             // 
-            txtSearch.Location = new Point(900, 380);
+            txtSearch.Location = new Point(859, 12);
+            txtSearch.Multiline = true;
             txtSearch.Name = "txtSearch";
             txtSearch.PlaceholderText = "Search Item...";
-            txtSearch.Size = new Size(200, 23);
-            txtSearch.TabIndex = 6;
-            txtSearch.TextChanged += txtSearch_TextChanged_1;
+            txtSearch.Size = new Size(233, 40);
+            txtSearch.TabIndex = 2;
+            txtSearch.TextChanged += txtSearch_TextChanged;
             // 
             // lblTitle
             // 
             lblTitle.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
             lblTitle.ForeColor = Color.FromArgb(44, 62, 80);
-            lblTitle.Location = new Point(28, 12);
+            lblTitle.Location = new Point(25, 12);
             lblTitle.Name = "lblTitle";
             lblTitle.Size = new Size(400, 40);
-            lblTitle.TabIndex = 0;
+            lblTitle.TabIndex = 3;
             lblTitle.Text = "RB Mini Hardware - Items";
-            // 
-            // btnSalesMonitoring
-            // 
-            btnSalesMonitoring.Location = new Point(921, 12);
-            btnSalesMonitoring.Name = "btnSalesMonitoring";
-            btnSalesMonitoring.Size = new Size(179, 34);
-            btnSalesMonitoring.TabIndex = 7;
-            btnSalesMonitoring.Text = "SALES MONITORING";
-            btnSalesMonitoring.UseVisualStyleBackColor = true;
-            btnSalesMonitoring.Click += btnSalesMonitoring_Click;
             // 
             // FrmItems
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1139, 480);
-            Controls.Add(btnSalesMonitoring);
+            ClientSize = new Size(1124, 562);
             Controls.Add(lblTitle);
             Controls.Add(txtSearch);
-            Controls.Add(btnLogout);
-            Controls.Add(btnPurchase);
             Controls.Add(btnAddItem);
             Controls.Add(dgvItems);
             Name = "FrmItems";
@@ -243,10 +379,7 @@ namespace RBMiniHardwareSalesSystem
 
         private DataGridView dgvItems;
         private Button btnAddItem;
-        private Button btnPurchase;
-        private Button btnLogout;
         private TextBox txtSearch;
         private Label lblTitle;
-        private Button btnSalesMonitoring;
     }
 }
